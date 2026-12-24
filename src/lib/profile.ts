@@ -6,7 +6,7 @@ export const profile = {
   bio: "UI/UX 디자인부터 실제 제품 구현까지, 디자인과 개발의 경계를 넘나들며 사용자 경험을 만드는 Developer입니다.",
   interest:
     "현재는 Design System과 재사용 가능한 UI Architecture, 그리고 AI Agent를 실제 개발 Workflow에 통합하는 Developer Tooling에 관심을 두고 있습니다.",
-  githubUrl: "https://github.com/san5an3an",
+  githubUrl: "https://github.com/im-umbrella-3an",
   figmaUrl:
     "https://www.figma.com/design/YBcLGvMB0dIIQ6RCiDSIJ2/-PortFolio--SAN-KANG?node-id=0-1",
 };
