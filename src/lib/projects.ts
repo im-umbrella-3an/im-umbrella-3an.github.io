@@ -45,7 +45,7 @@ export const projects: Project[] = [
       "화면 11개와 로그인을 만들었고, 데이터는 Mock 이라 실제 API 없이 동작해요. 백엔드가 붙일 연결 함수 84개와 반환 타입을 미리 정해 두었어요.",
     ],
     stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "shadcn/ui", "MUI", "Recharts", "Playwright"],
-    repoUrl: "https://github.com/san5an3an/cbm260-aibase-ml-web-react",
+    repoUrl: "https://github.com/im-umbrella-3an/cbm260-aibase-ml-web-react",
     facts: [
       { label: "화면", value: "11개와 로그인" },
       { label: "연결 함수", value: "84개" },
@@ -150,7 +150,7 @@ export const projects: Project[] = [
       "서로 독립적으로 설계된 20종의 디자인 시스템과 동일한 컴포넌트 규격을 다양한 UI 라이브러리에 적용하여, 구현 방식과 디자인 토큰의 적용 범위를 한 화면에서 비교할 수 있도록 구성한 프로젝트입니다.",
     ],
     stack: ["React", "TypeScript", "shadcn/ui", "Next.js", "Playwright"],
-    repoUrl: "https://github.com/san5an3an/minari-design-storybook",
+    repoUrl: "https://github.com/im-umbrella-3an/minari-design-storybook",
     facts: [
       { label: "디자인 시스템", value: "20종" },
       { label: "컴포넌트 계약", value: "74종" },
@@ -279,7 +279,7 @@ export const projects: Project[] = [
       "회사에서 만든 앱으로, 기획과 디자인을 맡았고 공용 위젯, 차트, 검색 필터 같은 공통 부분과 홈, 매출 변화, 상품 매출 화면을 만들었어요.",
     ],
     stack: ["Flutter", "Dart", "Riverpod 3", "go_router 17", "fl_chart", "Firebase Cloud Messaging"],
-    repoUrl: "https://github.com/san5an3an/paytap_flutter_employee_app",
+    repoUrl: "https://github.com/im-umbrella-3an/paytap_flutter_employee_app",
     facts: [
       { label: "화면", value: "29개" },
       { label: "화면 경로", value: "35개" },
@@ -418,7 +418,7 @@ export const projects: Project[] = [
       "백엔드는 Cloudflare Workers 와 D1 을 사용해서 만들었어요.",
     ],
     stack: ["Swift 6", "SwiftUI", "Cloudflare Workers", "Hono", "Cloudflare D1"],
-    repoUrl: "https://github.com/san5an3an/WE-ON",
+    repoUrl: "https://github.com/im-umbrella-3an/WE-ON",
     facts: [
       { label: "최소 버전", value: "iOS 17.0" },
       { label: "앱 테스트", value: "단위 32개, UI 1개" },
@@ -624,7 +624,7 @@ export const projects: Project[] = [
     summary: "전기차 충전소를 찾고 충전까지 이어주는 iOS 앱이에요.",
     lead: ["전기차 충전소를 찾고 충전까지 이어주는 iOS 앱이에요."],
     stack: ["Swift", "UIKit", "KakaoMapsSDK"],
-    repoUrl: "https://github.com/san5an3an/GREEON_swift",
+    repoUrl: "https://github.com/im-umbrella-3an/GREEON_swift",
     facts: [
       { label: "UI", value: "UIKit" },
       { label: "지도", value: "KakaoMapsSDK" },
