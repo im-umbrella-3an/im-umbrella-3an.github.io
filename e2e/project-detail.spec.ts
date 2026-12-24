@@ -20,7 +20,7 @@ test.describe("프로젝트 상세 화면 이동", () => {
     await expect(page.getByRole("heading", { level: 1, name: "WE-ON" })).toBeAttached();
     await expect(page.locator("article header").getByRole("link", { name: "Repository 보기" })).toHaveAttribute(
       "href",
-      "https://github.com/san5an3an/WE-ON",
+      "https://github.com/im-umbrella-3an/WE-ON",
     );
   });
 
@@ -28,7 +28,7 @@ test.describe("프로젝트 상세 화면 이동", () => {
     await page.goto("/");
     await skipButton(page).click();
     const repoLink = projectCard(page, "GREEON").getByRole("link", { name: "Repository" });
-    await expect(repoLink).toHaveAttribute("href", "https://github.com/san5an3an/GREEON_swift");
+    await expect(repoLink).toHaveAttribute("href", "https://github.com/im-umbrella-3an/GREEON_swift");
     await expect(repoLink).toHaveAttribute("target", "_blank");
   });
 
@@ -458,7 +458,7 @@ test.describe("상세 화면 실제 화면 이미지", () => {
     }
     await expect(page.locator("article header").getByRole("link", { name: "Repository 보기" })).toHaveAttribute(
       "href",
-      "https://github.com/san5an3an/paytap_flutter_employee_app",
+      "https://github.com/im-umbrella-3an/paytap_flutter_employee_app",
     );
   });
 
@@ -490,7 +490,7 @@ test.describe("상세 화면 실제 화면 이미지", () => {
     }
     await expect(page.locator("article header").getByRole("link", { name: "Repository 보기" })).toHaveAttribute(
       "href",
-      "https://github.com/san5an3an/cbm260-aibase-ml-web-react",
+      "https://github.com/im-umbrella-3an/cbm260-aibase-ml-web-react",
     );
   });
 
